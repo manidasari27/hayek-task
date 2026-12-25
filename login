@@ -22,6 +22,7 @@
                         <li>Home</li>
                         <li>Guides</li>
                         <li>Flights</li>
+                        <li>Hotels</li>
                         <li>About</li>
                     </ul>
                 </div>
