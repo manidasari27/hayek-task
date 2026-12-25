@@ -8,7 +8,7 @@
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrapicons.css">
         <style>
             ul li{
-                padding-left: 30px;
+                padding-left: 40px;
                 font-weight: bold;
                 cursor: pointer;
             }
@@ -31,7 +31,7 @@
             </div> 
             <div style="margin-top: 70px;" class="row container">
                 <div style="margin-left: 110px;" class="col">
-                    <h1 style="font-weight: bold;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Travel to<br/> your dream<br/> destination</h1>
+                    <h1 style="font-weight: bold;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Travel To<br/> your dream<br/> Destinations</h1>
                     <p>Lorem ipsum dolor sit amet, consectetur adipi scing elit, sed do<br/> eismod tempor incididunt ut labore et dolore magna aliqua.<br/>Quis ipsum sus pendisse ultrice  gravida.</p><br/><br/>
                     <button style="border-radius: 0px;" class="btn btn-dark">Reserve Ticket</button>
                 </div>
