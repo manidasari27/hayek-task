@@ -23,6 +23,7 @@
                         <li>Guides</li>
                         <li>Flights</li>
                         <li>Hotels</li>
+                        <li>Activities</li>
                         <li>About</li>
                     </ul>
                 </div>
